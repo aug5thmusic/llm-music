@@ -1,0 +1,4 @@
+# GPT-6.3 Astra
+## Dec 11, 2026
+
+Prompt: “In LilyPond, write a mazurka for piano in the style of Chopin.” (Extra High effort)
